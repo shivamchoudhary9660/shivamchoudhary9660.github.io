@@ -1,24 +1,23 @@
 # Hi, I'm **Shivam Choudhary**
 
-**Data Analyst | Power BI | SQL | Python**
+**Data Analyst specializing in Power BI, SQL, and data-driven business insights**
 
 ---
 
 ## About Me
 
 * **3+ years of experience in Data Analysis**
-* Skilled in **Power BI, SQL, Excel**
-* Preparing for **Data Analyst roles (2025 hiring)**
-* Passionate about **solving real business problems using data**
+* Skilled in **Power BI, SQL, and Excel** for data transformation and visualization
+* Passionate about **solving real-world business problems using data-driven approaches**
 
 ---
 
 ## Skills
 
-* **Power BI** (DAX, Dashboarding)
-* **SQL** (Joins, CTEs, Optimization)
-* **Python** (Pandas, NumPy)
-* **Excel** (Advanced formulas, dashboards)
+* **Power BI** (DAX, Dashboarding, Data Modeling)
+* **SQL** (Joins, CTEs, Query Optimization)
+* **Python** (Pandas, NumPy for data analysis)
+* **Excel** (Advanced formulas, dashboards, data analysis)
 
 ---
 
@@ -26,17 +25,23 @@
 
 ### **Location Intelligence Project**
 
-* **Analyzed location-based data** to identify best areas for business expansion
-* Built **Power BI dashboard** for decision-making
-* Delivered **actionable business insights**
+* Performed **location-based data analysis** to identify high-potential areas for business expansion
+* Developed an **interactive Power BI dashboard** to support strategic decision-making
+* Identified **high-demand, low-competition locations** using data-driven insights
+* Delivered **actionable recommendations** to improve business growth and site selection
+
+
 
 ---
 
 ### **Business 360 Dashboard**
 
-* Built **end-to-end Power BI dashboard**
-* Integrated **multiple data sources**
-* Created **KPI-driven insights**
+* Built an **end-to-end Power BI dashboard** integrating multiple data sources
+* Designed **KPI-driven reports** to monitor business performance and trends
+* Implemented **data modeling and DAX calculations** for accurate analysis
+* Enabled stakeholders to **track performance and make informed decisions**
+
+
 
 ---
 
@@ -47,4 +52,4 @@
 
 ---
 
-**Always learning | Always improving**
+**Continuously improving skills and building data-driven solutions**
